@@ -1,12 +1,12 @@
 Actores principales:
 
-Correferente:
+Correferente: Es quien revisa memorias provenientes de distintos memoristas y les da su feedback.
 
-Pre-Memorista:
+Pre-Memorista: Es quien recibe diferentes propuestas de memorias del sistema.
 
-Memorista:
+Memorista: Sube avances de su memoria al sistema.
 
-Guia:
+Guia: Revisa avances de las memorias a su cargo y le da los feedback al sistema.
 
 
 
